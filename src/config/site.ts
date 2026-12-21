@@ -22,7 +22,7 @@ export const contact = {
   phoneAlt: '+44 20 4154 2542',
   email: 'contact@eurorank.com',
   emailHref: 'mailto:contact@eurorank.com',
-  address: '128A, Sewak Park, Uttam Nagar, New Delhi 110059, India',
+  address: '91springboard 3rd Floor, Harsh Bhawan, 67-68, Nehru Place, New Delhi, Delhi 110019',
   hours: 'Mon – Fri: 9:00 AM – 6:00 PM',
   hoursWeekend: 'Saturday: 9:00 AM – 4:00 PM',
 } as const
