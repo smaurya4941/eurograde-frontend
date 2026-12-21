@@ -4,7 +4,7 @@
 #
 # Repository variables (Settings → Secrets and variables → Actions → Variables):
 #   VITE_API_URL    API origin, e.g. https://eurogradeapi.ureligible.com (required)
-#   VITE_APP_NAME   optional, defaults to EuroGrades
+#   VITE_APP_NAME   optional, defaults to EuroRank
 #   ALLOW_INDEXING  set to "true" only on the final domain; otherwise search engines are blocked
 name: Build and publish deploy branch
 
@@ -48,7 +48,7 @@ jobs:
       - name: Build
         env:
           VITE_API_URL: ${{ vars.VITE_API_URL }}
-          VITE_APP_NAME: ${{ vars.VITE_APP_NAME || 'EuroGrades' }}
+          VITE_APP_NAME: ${{ vars.VITE_APP_NAME || 'EuroRank' }}
         run: npm run build
 
       - name: Keep staging out of search engines
